@@ -7,7 +7,7 @@ numpy==2.5.1
 numpy-financial==1.0.0
 
 plotly==6.9.0
-matplotlib==3.11.0
+matplotlib==3.11.1
 
 requests==2.34.2
 geopy==2.4.1
