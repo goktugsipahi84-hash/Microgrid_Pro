@@ -1,0 +1,57 @@
+[
+    {
+        "id": 1,
+        "brand": "Huawei",
+        "model": "SUN2000-30KTL-M3",
+        "power_kw": 30,
+        "efficiency": 98.7,
+        "mppt": 4,
+        "max_dc_voltage": 1100,
+        "ac_voltage": 400,
+        "phases": 3
+    },
+    {
+        "id": 2,
+        "brand": "Huawei",
+        "model": "SUN2000-50KTL-M3",
+        "power_kw": 50,
+        "efficiency": 98.8,
+        "mppt": 6,
+        "max_dc_voltage": 1100,
+        "ac_voltage": 400,
+        "phases": 3
+    },
+    {
+        "id": 3,
+        "brand": "Sungrow",
+        "model": "SG50CX",
+        "power_kw": 50,
+        "efficiency": 98.7,
+        "mppt": 5,
+        "max_dc_voltage": 1100,
+        "ac_voltage": 400,
+        "phases": 3
+    },
+    {
+        "id": 4,
+        "brand": "GoodWe",
+        "model": "GW50K-HT",
+        "power_kw": 50,
+        "efficiency": 98.6,
+        "mppt": 4,
+        "max_dc_voltage": 1100,
+        "ac_voltage": 400,
+        "phases": 3
+    },
+    {
+        "id": 5,
+        "brand": "Fronius",
+        "model": "Tauro Eco 50-3-D",
+        "power_kw": 50,
+        "efficiency": 98.5,
+        "mppt": 3,
+        "max_dc_voltage": 1000,
+        "ac_voltage": 400,
+        "phases": 3
+    }
+]

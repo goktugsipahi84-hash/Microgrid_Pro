@@ -1,0 +1,45 @@
+/* Ana Sayfa */
+
+.main {
+
+    background-color: #F5F7FA;
+
+}
+
+/* KPI Kartları */
+
+div[data-testid="metric-container"]{
+
+    background:white;
+
+    border-radius:15px;
+
+    padding:20px;
+
+    border:1px solid #E0E0E0;
+
+    box-shadow:0px 3px 10px rgba(0,0,0,0.08);
+
+}
+
+/* Sidebar */
+
+section[data-testid="stSidebar"]{
+
+    background:#1F2937;
+
+}
+
+/* Başlık */
+
+h1{
+
+    color:#0F172A;
+
+}
+
+h2{
+
+    color:#1E3A8A;
+
+}

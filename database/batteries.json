@@ -1,0 +1,72 @@
+[
+    {
+        "id": 1,
+        "brand": "Pylontech",
+        "model": "US5000",
+        "chemistry": "LiFePO4",
+        "capacity_kwh": 4.8,
+        "usable_capacity_kwh": 4.56,
+        "nominal_voltage": 48,
+        "efficiency": 95,
+        "dod": 95,
+        "cycle_life": 6000,
+        "max_charge_kw": 2.4,
+        "max_discharge_kw": 2.4
+    },
+    {
+        "id": 2,
+        "brand": "Huawei",
+        "model": "LUNA2000-15-S0",
+        "chemistry": "LiFePO4",
+        "capacity_kwh": 15,
+        "usable_capacity_kwh": 15,
+        "nominal_voltage": 600,
+        "efficiency": 96,
+        "dod": 100,
+        "cycle_life": 6000,
+        "max_charge_kw": 5,
+        "max_discharge_kw": 5
+    },
+    {
+        "id": 3,
+        "brand": "BYD",
+        "model": "Battery-Box Premium HVM 22.1",
+        "chemistry": "LiFePO4",
+        "capacity_kwh": 22.1,
+        "usable_capacity_kwh": 22.1,
+        "nominal_voltage": 400,
+        "efficiency": 96,
+        "dod": 100,
+        "cycle_life": 6000,
+        "max_charge_kw": 11,
+        "max_discharge_kw": 11
+    },
+    {
+        "id": 4,
+        "brand": "Tesla",
+        "model": "Powerwall 3",
+        "chemistry": "LFP",
+        "capacity_kwh": 13.5,
+        "usable_capacity_kwh": 13.5,
+        "nominal_voltage": 400,
+        "efficiency": 90,
+        "dod": 100,
+        "cycle_life": 5000,
+        "max_charge_kw": 5,
+        "max_discharge_kw": 11.5
+    },
+    {
+        "id": 5,
+        "brand": "CATL",
+        "model": "EnerOne Outdoor Cabinet",
+        "chemistry": "LiFePO4",
+        "capacity_kwh": 372,
+        "usable_capacity_kwh": 353,
+        "nominal_voltage": 1331,
+        "efficiency": 95,
+        "dod": 95,
+        "cycle_life": 8000,
+        "max_charge_kw": 186,
+        "max_discharge_kw": 186
+    }
+]

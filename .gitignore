@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Environment variables and private keys
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Generated output
+reports/
+exports/
+output/
+data/cache/
+*.log
+*.tmp
+*.bak
+~$*
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

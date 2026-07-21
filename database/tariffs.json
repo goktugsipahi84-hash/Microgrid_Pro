@@ -1,0 +1,38 @@
+[
+    {
+        "id": 1,
+        "subscriber_type": "Mesken",
+        "tariff": "Tek Zamanlı",
+        "day_price": 2.59,
+        "peak_price": 2.59,
+        "night_price": 2.59,
+        "currency": "TRY"
+    },
+    {
+        "id": 2,
+        "subscriber_type": "Ticarethane",
+        "tariff": "Tek Zamanlı",
+        "day_price": 4.78,
+        "peak_price": 4.78,
+        "night_price": 4.78,
+        "currency": "TRY"
+    },
+    {
+        "id": 3,
+        "subscriber_type": "Sanayi",
+        "tariff": "Çok Zamanlı",
+        "day_price": 3.94,
+        "peak_price": 5.89,
+        "night_price": 2.12,
+        "currency": "TRY"
+    },
+    {
+        "id": 4,
+        "subscriber_type": "Organize Sanayi Bölgesi",
+        "tariff": "Çok Zamanlı",
+        "day_price": 3.71,
+        "peak_price": 5.42,
+        "night_price": 2.01,
+        "currency": "TRY"
+    }
+]
